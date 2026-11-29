@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silat Senja: Duel di Pasar Malam — Duel Silat Dua Pemain</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #160d20; height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-height: 100vh; color: #f4f1de;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; background: #2b1a4e;
+    box-shadow: 0 0 60px rgba(255, 150, 80, 0.25);
+  }
+  #foot {
+    text-align: center; font-size: 13px; color: #9a8fa0; padding: 10px 16px 16px;
+    line-height: 1.6;
+  }
+  #foot b { color: #ffd166; }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="arena" width="1280" height="800"></canvas>
+    <div id="foot">
+      <b>Silat Senja: Duel di Pasar Malam</b> — duel pencak silat dua pemain di pasar malam.
+      P1 (Bara): A/D gerak · F/G serang · Q/E ganti kuda-kuda · J Jurus.
+      P2 (Bayu): ←/→ gerak · K/L serang · ,/. ganti kuda-kuda · M Jurus.
+      Tahan tombol menjauh untuk menangkis · P jeda · N bisu · R duel ulang.
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
